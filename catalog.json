@@ -1,0 +1,24 @@
+{
+  "sites": {
+    "orca": {
+      "brand": "Orca",
+      "source": "https://orca.dev/docs",
+      "chapters": 75,
+      "built_at": "2026-12-19T06:12:16+00:00",
+      "checked_at": "2026-12-19T06:11:46+00:00",
+      "html": "orca-docs-zh/orca-tutorial.html",
+      "pdf_zh": "orca-docs-zh/orca-tutorial-zh-CN.pdf",
+      "pdf_en": "orca-docs-zh/orca-tutorial-en.pdf"
+    },
+    "t3": {
+      "brand": "T3 Code",
+      "source": "https://t3.codes/docs",
+      "chapters": 62,
+      "built_at": "2026-12-19T06:08:15+00:00",
+      "checked_at": "2026-12-19T06:12:42+00:00",
+      "html": "t3-docs-zh/t3-code-tutorial.html",
+      "pdf_zh": "t3-docs-zh/t3-code-tutorial-zh-CN.pdf",
+      "pdf_en": "t3-docs-zh/t3-code-tutorial-en.pdf"
+    }
+  }
+}

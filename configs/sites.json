@@ -1,0 +1,32 @@
+{
+  "sites": {
+    "orca": {
+      "brand": "Orca",
+      "base_url": "https://orca.dev/docs",
+      "output_dir": "orca-docs-zh",
+      "stem": "orca-tutorial",
+      "article_xpath": "//article",
+      "nav_xpath": "//*[@id='nd-sidebar']//a/@href",
+      "sitemaps": ["https://orca.dev/sitemap.xml"],
+      "skip_prefixes": ["/docs/raw", "/docs/api/", "/docs/sitemap"],
+      "known_missing": [],
+      "legacy_dir": "orca-docs-zh",
+      "max_pages": 250,
+      "delay_seconds": 0.4
+    },
+    "t3": {
+      "brand": "T3 Code",
+      "base_url": "https://t3.codes/docs",
+      "output_dir": "t3-docs-zh",
+      "stem": "t3-code-tutorial",
+      "article_xpath": "//article",
+      "nav_xpath": "//*[@id='blume-nav-drawer']//a/@href",
+      "sitemaps": ["https://t3.codes/sitemap.xml"],
+      "skip_prefixes": ["/docs/_", "/docs/api/", "/docs/sitemap"],
+      "known_missing": ["/docs/operations/00_development"],
+      "legacy_dir": "t3-docs-zh",
+      "max_pages": 250,
+      "delay_seconds": 0.4
+    }
+  }
+}

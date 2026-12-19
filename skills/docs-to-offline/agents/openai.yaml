@@ -1,0 +1,4 @@
+interface:
+  display_name: "Docs To Offline 文档归档"
+  short_description: "增量抓取技术文档，复用译文生成可离线阅读的中英双语 HTML 与浅色 PDF"
+  default_prompt: "使用 $docs-to-offline 更新项目中的 Orca 和 T3 Code 文档，只翻译变化内容，生成并验证完整 HTML 和中英文 PDF。"
