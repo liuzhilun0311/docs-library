@@ -5,6 +5,7 @@ from pathlib import Path
 from urllib.parse import unquote, urljoin, urlsplit
 
 import pymupdf as fitz
+from review_zh import review
 from lxml import etree, html
 from playwright.sync_api import sync_playwright
 
@@ -145,6 +146,9 @@ def make_book(folder, brand, lang, stem):
         source = folder / (record["output"] if chinese else record["source"])
         page = html.fromstring(source.read_bytes())
         article = copy.deepcopy(page.xpath("//article")[0])
+        if chinese and brand in ("Orca", "T3 Code"):
+            original = html.fromstring((folder / record["source"]).read_bytes())
+            review(original.xpath("//article")[0], article)
         source_code = [node.text_content() for node in article.xpath(".//code")]
         expected_code += len(article.xpath(".//code"))
         strip_presentation(article)

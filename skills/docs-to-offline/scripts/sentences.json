@@ -1,0 +1,429 @@
+{
+  "Linux: AppImage x64 · arm64 · .deb · .rpm — see Linux for which to pick": [
+    "",
+    "Linux：",
+    "AppImage ",
+    "",
+    " · ",
+    "",
+    " · ",
+    "",
+    " · ",
+    "",
+    "。选用哪种格式，请参阅 ",
+    "Linux",
+    " 一节。"
+  ],
+  "Older versions: GitHub Releases.": [
+    "历史版本见 ",
+    "GitHub Releases",
+    "。"
+  ],
+  "brew upgrade --cask stablyai/orca/orca picks up new stable builds. Always use the full name: bare orca is an unrelated Plotly cask. The cask tracks the stable channel — for RC builds, use the GitHub Releases links above or the in-app Check for Updates flow described under Updates.": [
+    "运行 ",
+    "",
+    " 即可升级到最新稳定版。请写全包名，单独指定 ",
+    "",
+    " 会指向 Plotly 的同名软件包。Homebrew 只跟踪稳定版。如需 RC 版，可从上方的 GitHub 链接下载，或在应用内使用 ",
+    "Check for Updates",
+    "，具体操作见《",
+    "更新",
+    "》。"
+  ],
+  "Offer to import ~/.claude, ~/.codex, and Ghostty terminal settings if present.": [
+    "如果检测到已有配置，Orca 会询问你是否导入 ",
+    "",
+    "、",
+    "",
+    " 和 Ghostty 终端的设置。"
+  ],
+  "Orca checks the stable channel for updates. Under Settings → General → Updates, choose Check to check without automatic installation, Install to download, install, and relaunch automatically, or Off to stop background checks. Check is the default for existing installs. With Off, you can still check manually unless a team policy disables it; required team updates can override the local setting. Automatic installation follows your check cadence, channel, and update delay. Orca waits if installation would terminate a live or launching in-process terminal, a WSL move is active, or window state cannot be saved. Agent CLI update checks have a separate switch under Settings → Agents.": [
+    "Orca 默认检查 ",
+    "stable",
+    "（稳定版）通道。打开 ",
+    "Settings → General → Updates",
+    "，选择 ",
+    "Check",
+    " 只检查更新，选择 ",
+    "Install",
+    " 自动下载、安装并重启，选择 ",
+    "Off",
+    " 关闭后台检查。已有安装默认使用 Check。关闭后台检查后仍可手动检查，除非团队策略禁止。团队可以强制要求更新。自动安装会遵循你设置的检查频率、更新通道和延迟。如果更新会中断正在运行或启动的内置终端，或 WSL 正在迁移，或窗口状态无法保存，Orca 会推迟安装。编程助手 CLI 的更新检查可在 ",
+    "Settings → Agents",
+    " 中单独设置。"
+  ],
+  "There is no permanent in-app opt-in for the RC channel. Modifier clicks on Check for Updates (Settings → General → Updates, or the app / Help menu):": [
+    "如需临时检查 RC 版，请按住下表中的修饰键，再点击 ",
+    "Check for Updates",
+    "。这个选项位于 ",
+    "Settings → General → Updates",
+    "，也可从应用菜单或帮助菜单打开。应用内暂不支持永久切换到 RC 通道。"
+  ],
+  "Latest perf-tagged prerelease": [
+    "查找带有 ",
+    "perf",
+    " 标签的最新预发布版"
+  ],
+  "Each published release ships three Linux packages — an AppImage, a .deb, and an .rpm — for both x64 and arm64. They contain the same app. What differs is how updates reach you, so pick on that.": [
+    "每次发布都会提供 ",
+    "",
+    "、",
+    "",
+    " 和 ",
+    "",
+    " 三种 Linux 安装包，均支持 x64 和 arm64。三个版本功能相同，请按你偏好的更新方式选择。"
+  ],
+  "The .deb and .rpm put orca-ide on your PATH at install time, as /usr/bin/orca-ide.": [
+    "安装 ",
+    "",
+    " 或 ",
+    "",
+    " 软件包时，系统会将 ",
+    "",
+    " 加入 ",
+    "",
+    "。命令位于 ",
+    "",
+    "。"
+  ],
+  "With the AppImage, register the CLI from Settings → General → Orca CLI. That installs ~/.local/bin/orca-ide.": [
+    "使用 AppImage 时，请在 ",
+    "Settings → General → Orca CLI",
+    " 注册命令行工具。安装路径为 ",
+    "",
+    "。"
+  ],
+  "Do not verify with command -v orca: on a GNOME desktop that succeeds and resolves to the screen reader. Use orca-ide in your own shell and orca inside Orca. If you want the short name everywhere and you do not use the screen reader, link it yourself:": [
+    "在 GNOME 桌面上，",
+    "",
+    " 找到的可能是屏幕阅读器。请在系统终端使用 ",
+    "",
+    "，在 Orca 内置终端使用 ",
+    "",
+    "。如果你不用屏幕阅读器，又想在所有终端中使用短命令，可以自行创建符号链接。"
+  ],
+  "T3 Code is an open-source control plane for coding agents. It gives the coding agents already installed on your computer (or server) one fast, unified interface across desktop, web (app.t3.codes or local), and mobile (iOS and Android).": [
+    "T3 Code 是一款开源工具，方便你在不同设备上使用编程助手。你可以选择",
+    "桌面端",
+    "、",
+    "网页版",
+    "（",
+    "",
+    " 或本地部署）和",
+    "移动端",
+    "（iOS 和 Android）。"
+  ],
+  "Host (Environment) vs. Clients: A T3 Code server runs on the machine that holds your code and provider CLIs (your laptop, desktop, workstation, or VPS). Your desktop app, browser, and phone are clients connected to one or more environments.": [
+    "",
+    "主机（环境）与客户端",
+    "。存放代码和编程助手 CLI 的电脑或 VPS 运行 T3 Code ",
+    "服务器",
+    "。桌面应用、浏览器和手机都是",
+    "客户端",
+    "，可以连接一个或多个环境。"
+  ],
+  "T3 Code is not a harness on its own: It drives the agent harnesses you already have—Claude Code, Codex, Grok Build, Google Antigravity, OpenCode, Kiro, Pi, Muse Code, fx, or any ACP agent. You can switch providers or models mid-thread and even let one agent delegate tasks to another.": [
+    "",
+    "编程助手",
+    "。T3 Code 可以调用已有的 Claude Code、Codex、Grok Build、Google Antigravity、OpenCode、Kiro、Pi、Muse Code、fx，以及任何支持 ",
+    "ACP",
+    " 的助手。会话过程中可以切换助手或模型，也可以让一个助手把任务交给另一个助手。"
+  ],
+  "Projects: A project points to a folder on an environment (a single Git repo, a multi-repo folder, or a plain folder). You can also start scratch threads without a project.": [
+    "",
+    "项目",
+    "。每个项目对应环境中的一个目录，可以是单个 Git 仓库、",
+    "包含多个仓库的目录",
+    "，也可以是普通文件夹。你也可以",
+    "直接开始临时会话",
+    "，无需创建项目。"
+  ],
+  "Threads & Worktrees: Each task gets its own thread. Run a thread in the project’s main checkout, or choose New worktree to give it an isolated Git branch and working directory so multiple agents can work in parallel without stepping on each other.": [
+    "",
+    "会话与工作树",
+    "。每项任务都有独立的",
+    "会话",
+    "。你可以在项目的主工作目录中操作，也可以选择 ",
+    "New worktree",
+    " 创建独立的 Git 分支和工作目录，让多个助手并行工作，互不干扰。"
+  ],
+  "Permission modes: Control per thread whether an agent asks before acting (Supervised), auto-approves file edits (Auto-accept edits), uses provider auto-review (Auto), or runs without prompts (Full access).": [
+    "",
+    "权限模式",
+    "。每个会话可以单独设置权限。选择 ",
+    "Supervised",
+    "，助手会在操作前询问。选择 ",
+    "Auto-accept edits",
+    "，文件编辑会自动获批。选择 ",
+    "Auto",
+    "，由服务提供方自动审核。选择 ",
+    "Full access",
+    "，助手可以直接执行操作。"
+  ],
+  "Bring your own subscription or API keys: T3 Code does not resell tokens. You need at least one installed, authenticated provider on the host machine before starting a thread (Codex via ChatGPT and Google Antigravity can install and sign in directly from T3 Code).": [
+    "",
+    "自备订阅或 API 密钥",
+    "。T3 Code 不转售 Token。开始会话前，请在主机上",
+    "安装至少一个编程助手并完成登录",
+    "。你可以在 T3 Code 中直接安装 Codex 并通过 ChatGPT 登录，也可以直接安装并登录 Google Antigravity。"
+  ],
+  "Code stays on your machine: Your code and prompts go directly from your host machine to your chosen provider—never through T3 Code servers.": [
+    "",
+    "代码保存在你的设备上",
+    "。主机会将代码和提示词直接发送给你选择的服务提供方，全程无需经过 T3 Code 的服务器。"
+  ],
+  "Your host must stay awake: Your phone and app.t3.codes are remote controls. If the host machine sleeps or shuts down, agents pause until it wakes. Use the background service for always-on hosts.": [
+    "",
+    "保持主机唤醒",
+    "。手机和 ",
+    "",
+    " 都用于远程操作。主机休眠或关机后，助手会暂停工作，直到主机恢复运行。需要主机长期在线时，可启用",
+    "后台服务",
+    "。"
+  ],
+  "Git is optional but unlocks the best features: Branching, isolated worktrees, turn diffs, and one-click PRs require a Git repository (and a signed-in host CLI or token for PRs/issues).": [
+    "",
+    "Git 功能",
+    "。普通文件夹也能使用 T3 Code。创建分支、隔离工作树、查看每轮改动和一键创建 PR 都需要 Git 仓库。处理 PR 和 Issue 还需登录代码托管平台的 CLI，或提供访问令牌。"
+  ],
+  "No local-model focus: T3 Code is designed for frontier coding agents (though OpenAI-compatible local endpoints like Ollama can be used for lightweight text generation like thread titles).": [
+    "",
+    "本地模型",
+    "。T3 Code 主要面向主流编程助手。生成会话标题等轻量级",
+    "文本生成",
+    "任务也可以使用 Ollama 等兼容 OpenAI API 的本地服务。"
+  ],
+  "Device vs. server settings: Appearance, keybinding preferences, and saved PR views live per device; provider configs, thread rules, worktree cleanup, and scheduled tasks live on each server environment (with per-project overrides).": [
+    "",
+    "设置的生效范围",
+    "。外观、快捷键和保存的 PR 视图按设备存储。编程助手配置、会话规则、工作树清理和定时任务按服务器环境存储，也可以在项目中单独设置。"
+  ],
+  "Install T3 Code on the machine where your agents will run (Install T3 Code).": [
+    "在运行编程助手的主机上",
+    "安装 T3 Code",
+    "，详见《",
+    "安装指南",
+    "》。"
+  ],
+  "Set up at least one agent via the Welcome page or Settings → Providers (for example, claude auth login or codex login).": [
+    "",
+    "配置至少一个编程助手",
+    "。打开",
+    "欢迎页",
+    "或 ",
+    "Settings → Providers",
+    "，按提示完成登录。也可以运行 ",
+    "",
+    " 或 ",
+    "",
+    "。"
+  ],
+  "Open or clone a project and start a thread (Working with threads).": [
+    "",
+    "打开或克隆项目",
+    "，然后新建会话。详见《",
+    "管理会话",
+    "》。"
+  ],
+  "T3 Code runs coding agents on your computer (or server) and lets you control them from the desktop app, web app, or mobile app. Install T3 Code on the machine where your agents will run first.": [
+    "T3 Code 在你的电脑或服务器上运行编程助手。你可以通过桌面应用、浏览器或手机操作这些助手。请先在运行助手的那台机器上安装 T3 Code。"
+  ],
+  "You need at least one installed, authenticated coding agent (provider) before starting a thread. You can launch T3 Code first and set up providers from the Welcome page or Settings → Providers.": [
+    "开始会话前，请至少安装一个编程助手并完成登录。你也可以先启动 T3 Code，再通过",
+    "欢迎页",
+    "或 ",
+    "Settings → Providers",
+    " 完成配置。"
+  ],
+  "Install the t3 command to ~/.local/bin:": [
+    "将 ",
+    "",
+    " 命令安装到 ",
+    "",
+    "。"
+  ],
+  "Set T3CODE_CHANNEL=nightly for nightly builds or T3CODE_VERSION=<ver> to pin a version. To try once without installing, run npx t3@latest (requires Node.js; always runs the latest stable release).": [
+    "如需安装每日构建版，请设置 ",
+    "",
+    "。如需指定版本，请设置 ",
+    "",
+    "。只想临时试用时，可直接运行 ",
+    "",
+    "（需要 Node.js，每次都会运行最新稳定版）。"
+  ],
+  "If t3 reports a server is already running, connect with t3 pair or pass a separate --base-dir. Run t3 --help for all commands.": [
+    "如果 ",
+    "",
+    " 提示服务器已在运行，可用 ",
+    "",
+    " 连接现有服务器，或通过 ",
+    "",
+    " 指定另一个数据目录。运行 ",
+    "",
+    " 可查看全部命令。"
+  ],
+  "There is no standalone t3 binary for Intel Macs—use the desktop app, or build a server from source with vp (development runbook):": [
+    "Intel Mac 暂无独立的 ",
+    "",
+    " 可执行文件。你可以使用桌面版，也可以用 ",
+    "",
+    " 从源码构建服务器，详见",
+    "开发指南",
+    "。"
+  ],
+  "Choose your installer on the download page or install via a package manager:": [
+    "前往",
+    "下载页",
+    "选择适合你系统的安装包，或通过包管理器安装。"
+  ],
+  "If you haven’t added the Extras bucket, run scoop bucket add extras before installing with Scoop.": [
+    "如果还没有添加 Scoop 的 Extras 软件源，请先运行 ",
+    "",
+    "，再用 Scoop 安装。"
+  ],
+  "Linux AppImage: Make the file executable and run it directly (chmod +x ./T3-Code-*.AppImage && ./T3-Code-*.AppImage). Extracted copies cannot update themselves. If you already extracted the app, point your shortcut to the original AppImage. On Ubuntu or Debian, you can also install the .deb and use its launcher.": [
+    "",
+    "Linux AppImage",
+    "。赋予文件执行权限后直接运行（",
+    "",
+    "）。解包后的副本无法自行更新。若已解包，请将快捷方式指向原始 AppImage 文件。Ubuntu 和 Debian 用户也可以安装 ",
+    "",
+    " 包，使用随包提供的启动器。"
+  ],
+  "NixOS / Home Manager: Add pkgs.t3code to environment.systemPackages or home.packages (t3code-desktop launches the app; t3 is included). Update via Nix rather than the in-app updater.": [
+    "",
+    "NixOS / Home Manager",
+    "。将 ",
+    "",
+    " 加入 ",
+    "",
+    " 或 ",
+    "",
+    "。运行 ",
+    "",
+    " 可启动桌面版，软件包中也包含 ",
+    "",
+    " 命令。后续请通过 Nix 更新。"
+  ],
+  "The t3 command": [
+    "",
+    "",
+    " 命令"
+  ],
+  "The desktop app bundles t3 and sets it up on first launch (manage anytime under Settings → About → t3 command). Use Add to PATH if needed, then open a new terminal.": [
+    "桌面版自带 ",
+    "",
+    " 命令，首次启动时会自动配置。你可以随时打开 ",
+    "Settings → About → t3 command",
+    " 管理它。需要时点击 ",
+    "Add to PATH",
+    "，然后打开新的终端窗口。"
+  ],
+  "Open a folder in the running desktop app: Run t3 app (or t3 app ../my-project) from a terminal, or drag folders from your file manager onto the desktop sidebar.": [
+    "",
+    "在已运行的桌面应用中打开文件夹",
+    "。在终端运行 ",
+    "",
+    " 或 ",
+    "",
+    "，也可以将文件夹从文件管理器拖到桌面应用的侧边栏。"
+  ],
+  "Select a WSL distro in Settings → Sharing & access to run agents and projects inside WSL (install provider CLIs inside that distro). T3 Code manages its own server runtime inside WSL automatically. With WSL only on, the t3 command installs inside that distro, where it uses the same server and data as the app.": [
+    "在 ",
+    "Settings → Sharing & access",
+    " 中选择 WSL 发行版，即可在该环境中运行项目和编程助手。请先在该发行版内安装助手的 CLI。T3 Code 会自动管理 WSL 中的服务器运行环境。启用 ",
+    "WSL only",
+    " 后，发行版内安装的 ",
+    "",
+    " 命令与桌面应用会共用服务器和数据。"
+  ],
+  "Install from the App Store or Google Play (QR codes are also in Settings → About → Mobile app). The mobile app connects to a server on another machine via remote access.": [
+    "从 ",
+    "App Store",
+    " 或 ",
+    "Google Play",
+    " 安装。你也可以在 ",
+    "Settings → About → Mobile app",
+    " 扫码下载。安装后，通过",
+    "远程访问",
+    "连接另一台机器上的服务器。"
+  ],
+  "Store builds work with both Stable and Nightly servers. Optional Android beta APKs are under Android beta releases.": [
+    "应用商店版本可连接 Stable 和 Nightly 两个通道的服务器。如需试用 Android 测试版，请前往 ",
+    "Android beta releases",
+    " 下载 APK。"
+  ],
+  "If the mobile app crashes on launch, open Settings → Diagnostics on the next launch to copy recent startup crash reports.": [
+    "如果移动应用启动时闪退，下次打开时请前往 ",
+    "Settings → Diagnostics",
+    "，复制最近的启动崩溃报告。"
+  ],
+  "Open Settings → Providers (web or desktop), select the environment, and enable the providers you use. Installation and sign-in always happen on the environment’s machine.": [
+    "在网页版或桌面版打开 ",
+    "Settings → Providers",
+    "，选择环境并启用要使用的助手。安装和登录均在",
+    "该环境所在的主机",
+    "上完成。"
+  ],
+  "Binary path: If a CLI isn’t on the server’s PATH (common with version managers), set Binary path in the provider’s settings.": [
+    "",
+    "可执行文件路径",
+    "。如果服务器的 ",
+    "",
+    " 中找不到 CLI（使用版本管理器时较常见），请在对应助手的设置中填写 ",
+    "Binary path",
+    "。"
+  ],
+  "Updates: Click Update now on outdated provider cards (supports Homebrew, mise latest, npm/pnpm/Yarn/Bun/Volta/Vite+, or the CLI’s own updater; update Nix, Chocolatey, or pinned mise installs manually).": [
+    "",
+    "更新",
+    "。在需要更新的助手卡片上点击 ",
+    "Update now",
+    "。支持 Homebrew、mise 的 ",
+    "latest",
+    " 版本、npm、pnpm、Yarn、Bun、Volta、Vite+ 和 CLI 自带的更新工具。通过 Nix、Chocolatey 安装或由 mise 固定版本的助手需要手动更新。"
+  ],
+  "Multiple instances: Add extra provider instances for separate accounts, API keys, or custom endpoints (mark secret env vars as sensitive).": [
+    "",
+    "多个实例",
+    "。同一助手可以添加多个实例，分别配置账号、API 密钥或自定义服务地址。请将包含密钥的环境变量标为敏感信息。"
+  ],
+  "If a working CLI times out during T3 Code’s readiness check, increase its probe deadline (in milliseconds) in the server’s environment (or systemd override / service.env) and restart:": [
+    "如果 CLI 本身运行正常，但 T3 Code 检查就绪状态时超时，请在服务器环境变量中延长探测超时时间（单位为毫秒），然后重启服务器。也可以通过 systemd 覆盖配置或 ",
+    "",
+    " 设置这些变量。"
+  ],
+  "Set up on the Welcome page installs Codex CLI and signs in, or run codex login.": [
+    "在欢迎页点击 ",
+    "Set up",
+    " 即可安装 ",
+    "",
+    " 并登录。也可以运行 ",
+    "",
+    " 登录。"
+  ],
+  "Set up on the Welcome page installs Claude Code and signs in, or run claude auth login.": [
+    "在欢迎页点击 ",
+    "Set up",
+    " 即可安装 ",
+    "",
+    " 并登录。也可以运行 ",
+    "",
+    " 登录。"
+  ],
+  "Set up on the Welcome page installs Google’s CLI (or the managed runtime) and signs in with Google.": [
+    "在欢迎页点击 ",
+    "Set up",
+    "，安装 Google CLI 或托管运行环境，然后使用 Google 账号登录。"
+  ],
+  "Enable Grok Build and sign in in Settings, or set CURSOR_API_KEY.": [
+    "在 Settings 中启用 Grok Build 并登录，或设置 ",
+    "",
+    "。"
+  ],
+  "Add GitHub Copilot and other agents in Settings → Providers → Add provider → Show more.": [
+    "打开 ",
+    "Settings → Providers → Add provider → Show more",
+    "，即可添加 GitHub Copilot 等助手。"
+  ]
+}
