@@ -2,6 +2,8 @@
 
 Orca 与 T3 Code 的非官方中文文档归档，提供可离线阅读的中英双语 HTML，以及中英文浅色 PDF。
 
+[在线阅读与下载](https://liuzhilun0311.github.io/docs-library/)
+
 ## 阅读与下载
 
 | 教程 | 完整 HTML | 中文 PDF | English PDF |

@@ -305,5 +305,3 @@ def validate(browser, target, chapters, work):
     context.close()
     return {"output": str(target), "chapters_per_language": chapters,
             "bytes": target.stat().st_size, "offline": True, "browser_errors": errors}
-
-
